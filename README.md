@@ -6,7 +6,7 @@ I have a BSc & MSc in bioinformatics and experience in biomedical data analysis 
 
 Lately, I’ve become more interested in the methods themselves (the theory, the math, the “why it works” - beyond the data). I now see myself at the crossroads of applied and theoretical research: still focused on building useful things, but also enjoying the nerdy side of exploring, understanding, and improving how they work. And I really like clean code and elegant solutions 🤓. 
   
-With that in mind, I’m currently looking for a final-year internship and exploring PhD opportunities in the field of applied maths & machine learning. 
+With that in mind, I’m actively exploring PhD opportunities in the field of applied maths & machine learning. 
 </p>
 
 <p align="center"> 📫 Feel free to reach me: <b>nadiajuckova@gmail.com</b> 📫</p>
