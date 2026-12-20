@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋🏻, I'm Nadya 👩🏻‍🦰</h1> 
-<h3 align="center">Machine Learning student in the IASD (Artificial Intelligence, Systems & Data) program across Université Paris Dauphine–PSL, ENS & Mines Paris 🎓</h3> 
+<h3 align="center">A machine learning graduate from Université PSL with an interdisciplinary research background in probabilistic forecasting, statistical modeling and computational biology. I'm interested in developing generalizable machine learning methods for sequential and structured data, particularly representation learning and generative modeling of dynamical systems.</h3> 
 
 <p align="center"> 📫 Feel free to reach me: <b>nadiajuckova@gmail.com</b> 📫</p>
 
@@ -7,6 +7,8 @@
 <p align="center">
 <a href="https://linkedin.com/in/nadezhdazhukova" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nadezhdazhukova" height="30" width="40" /></a>
 </p>
+
+<!--
 <br>
 <p align="center">
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zhukovanadezhda&theme=dracula" alt="Profile Details">
@@ -15,7 +17,7 @@
 </p>
 
 <br>
-<!--
+
 <h1 align="center">🖥️ Projects 💡</h1> 
 <table align="center">
 <tr><th>Bioinformatics </th><th>Statistics</th></tr>
